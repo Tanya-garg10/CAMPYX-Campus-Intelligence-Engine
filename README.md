@@ -3,13 +3,9 @@
 > **From Campus Problems to Predictive Solutions.**  
 > An intelligent campus operations and infrastructure intelligence platform that empowers students to report issues seamlessly and equips campus administrators with explainable risk analytics powered by AI.
 
----
-
 ## 📌 Overview
 
 **CAMPYX** transforms campus grievance redressal from a reactive ticketing system into a predictive operations powerhouse. Built for university administrations, facility managers, and students, CAMPYX connects real-time student reports with **PredictIQ**—an explainable risk intelligence engine that forecasts recurring failures, maintenance bottlenecks, and infrastructure vulnerabilities before they escalate.
-
----
 
 ## ✨ Key Features
 
@@ -25,8 +21,6 @@
 - **PredictIQ Risk Engine:** Explainable AI analytics predicting failure clusters, recurring hot-spots, and structural degradation across academic blocks and hostels.
 - **Department Performance Metrics:** Deep analytics on team velocity, backlogs, and resolution efficiency across Facilities, Electrical, IT, Plumbing, and Security.
 
----
-
 ## 🛠️ Tech Stack
 
 - **Frontend:** [React 19](https://react.dev/), [TypeScript](https://www.typescriptlang.org/), [Vite](https://vite.dev/)
@@ -34,8 +28,6 @@
 - **Data Visualization:** [Recharts](https://recharts.org/)
 - **AI / LLM Integration:** [@google/genai](https://github.com/google-gemini/generative-ai-js) (Google Gemini API)
 - **Backend / Mock Services:** Express & TypeScript client services with local persistence & demo datasets
-
----
 
 ## 🚀 Getting Started
 
@@ -70,8 +62,6 @@ Ensure you have the following installed:
    ```
    Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
 
----
-
 ## 📜 Available Scripts
 
 | Command | Description |
@@ -81,8 +71,6 @@ Ensure you have the following installed:
 | `npm run preview` | Runs a local web server serving the production build |
 | `npm run lint` | Runs TypeScript type checking (`tsc --noEmit`) |
 | `npm run clean` | Cleans up the `dist` directory and build artifacts |
-
----
 
 ## 📁 Project Structure
 
@@ -103,15 +91,11 @@ campyx/
 └── README.md               # Project documentation
 ```
 
----
-
 ## 👥 Demo Personas
 
 CAMPYX comes with built-in instant demo personas so you can test both viewpoints without backend setup:
 - **Student Persona:** Access student reporting tools and personal complaint histories.
 - **Operations Admin Persona:** Access PredictIQ predictive analytics, administrative queues, and resolution pipelines.
-
----
 
 ## 📄 License
 
