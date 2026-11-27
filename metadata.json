@@ -1,0 +1,6 @@
+{
+  "name": "CAMPYX — The Campus Intelligence Engine",
+  "description": "From Campus Problems to Predictive Solutions. Identify recurring campus infrastructure problems, manage student complaints, and predict emerging risks using explainable analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
